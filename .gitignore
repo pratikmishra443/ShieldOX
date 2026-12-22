@@ -1,0 +1,14 @@
+# Local configuration and runtime secrets/data stay untracked.
+settings.ini
+application_data/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+*.log
+*.pcap
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
